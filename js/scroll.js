@@ -15,11 +15,9 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('motion');
 
   // The hero stays in place while the tournament plays to its end in the phone.
-  const hero = $('.hero'), pin = document.createElement('div');
-  pin.className = 'hero-pin';
-  hero.before(pin);
-  pin.append(hero);
-  // The pin changes the page height, and Safari does not correct the scroll for that.
+  // The page reserves this space with an inline script after the hero, before the first paint.
+  const hero = $('.hero'), pin = $('.hero-pin');
+  // A late font can still change the page height, and Safari does not correct the scroll for that.
   // Go to the link target again after each early layout, until the visitor acts.
   let target = location.hash && document.getElementById(location.hash.slice(1));
   const toTarget = () => { if (target) target.scrollIntoView({ behavior: 'instant' }); };
@@ -338,4 +336,5 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   new ResizeObserver(() => requestAnimationFrame(layout)).observe(main);
   addEventListener('resize', layout);
   document.fonts.ready.then(layout);
+  layout();
 }

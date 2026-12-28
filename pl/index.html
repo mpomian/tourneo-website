@@ -29,6 +29,7 @@
 <meta name="twitter:image" content="https://tourneo.app/img/pl/og.png">
 <link rel="preload" href="/fonts/nunito-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/style.css?v=5">
+<script src="/js/scroll.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -50,6 +51,7 @@
 </div>
 </header>
 <main id="main">
+<div class="hero-pin">
 <section class="hero navy">
 <div class="wrap hero-grid">
 <div class="hero-text">
@@ -98,6 +100,16 @@
 </div>
 </div>
 </section>
+</div>
+<script>
+// Reserve the pinned hero space before the first paint, or a refresh shows the next section first.
+// js/scroll.js uses the same sizes. Change both together.
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const pin=document.querySelector('.hero-pin'),hero=pin.firstElementChild,h=hero.offsetHeight;
+  hero.style.top=Math.min(document.querySelector('main').offsetTop,innerHeight-h)+'px';
+  pin.style.height=h+innerHeight*.6+'px';
+}
+</script>
 
 <section class="band" aria-labelledby="start">
 <div class="wrap">
@@ -228,6 +240,5 @@ const field=$('field'),draw=()=>{
 $('picker').hidden=false;field.addEventListener('input',draw);draw();
 }
 </script>
-<script src="/js/scroll.js?v=4" defer></script>
 </body>
 </html>
