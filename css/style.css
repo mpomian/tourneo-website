@@ -83,6 +83,9 @@ p{margin:0;text-wrap:pretty}
 .store-name{font-size:1.25rem;font-weight:800}
 .navy a.store{color:var(--navy)}
 .navy a.store:hover{background:var(--tint)}
+.store.web{background:var(--bright)}
+.store.web .store-pre{color:var(--navy)}
+.navy a.store.web:hover{background:#fff}
 
 /* Phones */
 .phone{border-radius:34px;border:7px solid #0C1426;background:#0C1426;overflow:hidden;box-shadow:0 18px 40px rgba(18,29,53,.24)}
