@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>tourneo.app: run a tournament from your phone</title>
-<meta name="description" content="Add your participants, pick a format, enter the scores, and watch the bracket and the table update. Knockout, league, Swiss, and more, on Android and iPhone.">
+<meta name="description" content="Add your participants, pick a format, enter the scores, and watch the bracket and the table update. Knockout, league, Swiss, and more, on Android and in your browser.">
 <meta name="theme-color" content="#1B2A49">
 <link rel="canonical" href="https://tourneo.app/">
 <link rel="alternate" hreflang="en" href="https://tourneo.app/">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="tourneo.app">
 <meta property="og:title" content="tourneo.app: run a tournament from your phone">
-<meta property="og:description" content="Add your participants, pick a format, enter the scores, and watch the bracket and the table update. Knockout, league, Swiss, and more, on Android and iPhone.">
+<meta property="og:description" content="Add your participants, pick a format, enter the scores, and watch the bracket and the table update. Knockout, league, Swiss, and more, on Android and in your browser.">
 <meta property="og:url" content="https://tourneo.app/">
 <meta property="og:image" content="https://tourneo.app/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -25,10 +25,10 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="tourneo.app: run a tournament from your phone">
-<meta name="twitter:description" content="Add your participants, pick a format, enter the scores, and watch the bracket and the table update. Knockout, league, Swiss, and more, on Android and iPhone.">
+<meta name="twitter:description" content="Add your participants, pick a format, enter the scores, and watch the bracket and the table update. Knockout, league, Swiss, and more, on Android and in your browser.">
 <meta name="twitter:image" content="https://tourneo.app/img/og.png">
 <link rel="preload" href="/fonts/nunito-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style.css?v=5">
+<link rel="stylesheet" href="/css/style.css?v=6">
 <script src="/js/scroll.js?v=5" defer></script>
 </head>
 <body>
@@ -39,13 +39,13 @@
 <nav aria-label="Main">
 <a class="wide" href="/#formats">Formats</a>
 <a class="wide" href="/#what">What it’s for</a>
-<a class="download" href="/#get">Download</a>
+<a class="download" href="/#get">Start</a>
 <a class="lang" href="/pl/" hreflang="pl" lang="pl" aria-label="PL: Polski"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span>PL</span></a>
 <button class="menu-button" type="button" popovertarget="menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
 <div class="menu" id="menu" popover onclick="this.hidePopover()">
 <a href="/#formats">Formats</a>
 <a href="/#what">What it’s for</a>
-<a href="/#get">Download</a>
+<a href="/#get">Start</a>
 </div>
 </nav>
 </div>
@@ -56,11 +56,12 @@
 <div class="wrap hero-grid">
 <div class="hero-text">
 <h1>Create, customize, play!</h1>
-<p class="lead">Meet tourneo.app, the mobile app that lets you set up a tournament for your group in seconds.</p>
+<p class="lead">Meet tourneo.app, the app that lets you set up a tournament for your group in seconds.</p>
 <p class="lead">Add your participants, pick a format, enter the scores, and watch the bracket update live.</p>
 <div class="stores">
 <a class="store-badge" href="https://play.google.com/store/apps/details?id=app.tourneo"><img src="/img/google-play-badge.png" width="564" height="168" decoding="async" alt="Get it on Google Play"></a>
 <span class="store" role="img" aria-label="App Store: Coming soon"><span class="store-pre">Coming soon</span><span class="store-name">App Store</span></span>
+<a class="store web" href="https://web.tourneo.app/" aria-label="Open in your browser"><span class="store-pre">Open in your</span><span class="store-name">Browser</span></a>
 </div>
 </div>
 <div class="hero-art" role="img" aria-label="A knockout bracket that runs through a phone with tourneo.app and ends at a gold trophy">
@@ -188,14 +189,14 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 </ul></div>
 <div class="keep"><div class="phone"><img src="/img/home-list.webp" width="660" height="1434" decoding="async" loading="lazy" alt="Home list with three tournaments in different sports, one finished"></div></div>
 </div>
-<p class="wrap data"><strong>Your tournaments stay on your phone.</strong> Everything is saved locally, so the app works offline too. <a href="/privacy/">Privacy policy</a></p>
+<p class="wrap data"><strong>Your tournaments stay on your device.</strong> Everything is saved locally, and the Android app works offline too. <a href="/privacy/">Privacy policy</a></p>
 </section>
 
 <section class="get navy" aria-labelledby="get">
 <div class="wrap">
 <div class="get-text">
-<h2 id="get">Get tourneo.app</h2>
-<p class="lead">Available on Google Play. Coming soon to the App Store.</p>
+<h2 id="get">Start your tournament</h2>
+<p class="lead">Get the Android app on Google Play, or start in your browser. Coming soon to the App Store.</p>
 <!-- STORE URLS: when the App Store app is live, replace the App Store <span class="store">
      below with <a class="store" href="STORE-URL"> and drop the "Coming soon" label.
      Do this on both the English page (index.html) and the Polish page (pl/index.html).
@@ -203,6 +204,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 <div class="stores">
 <a class="store-badge" id="store-google-play" href="https://play.google.com/store/apps/details?id=app.tourneo"><img src="/img/google-play-badge.png" width="564" height="168" decoding="async" loading="lazy" alt="Get it on Google Play"></a>
 <span class="store" id="store-app-store" role="img" aria-label="App Store: Coming soon"><span class="store-pre">Coming soon</span><span class="store-name">App Store</span></span>
+<a class="store web" id="store-web" href="https://web.tourneo.app/" aria-label="Open in your browser"><span class="store-pre">Open in your</span><span class="store-name">Browser</span></a>
 </div>
 <p>Questions first? <a href="/support/">See the support page</a></p>
 </div>
@@ -213,7 +215,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 <footer class="site-footer">
 <div class="wrap foot">
 <p><span class="wordmark" aria-label="tourneo.app"><span aria-hidden="true">tourneo<span class="app">.app</span></span></span></p>
-<nav aria-label="Footer"><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a></nav>
+<nav aria-label="Footer"><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/support/">Support</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a></nav>
 <p class="legal">Google Play and the Google Play logo are trademarks of Google LLC.</p>
 </div>
 </footer>

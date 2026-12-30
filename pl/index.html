@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>tourneo.app: prowadź turniej z telefonu</title>
-<meta name="description" content="Dodaj uczestników, wybierz format, wpisuj wyniki i patrz, jak drabinka i tabela się zmieniają. Puchar, liga, system szwajcarski i więcej, na Androida i iPhone’a.">
+<meta name="description" content="Dodaj uczestników, wybierz format, wpisuj wyniki i patrz, jak drabinka i tabela się zmieniają. Puchar, liga, system szwajcarski i więcej, na Androidzie i w przeglądarce.">
 <meta name="theme-color" content="#1B2A49">
 <link rel="canonical" href="https://tourneo.app/pl/">
 <link rel="alternate" hreflang="en" href="https://tourneo.app/">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="tourneo.app">
 <meta property="og:title" content="tourneo.app: prowadź turniej z telefonu">
-<meta property="og:description" content="Dodaj uczestników, wybierz format, wpisuj wyniki i patrz, jak drabinka i tabela się zmieniają. Puchar, liga, system szwajcarski i więcej, na Androida i iPhone’a.">
+<meta property="og:description" content="Dodaj uczestników, wybierz format, wpisuj wyniki i patrz, jak drabinka i tabela się zmieniają. Puchar, liga, system szwajcarski i więcej, na Androidzie i w przeglądarce.">
 <meta property="og:url" content="https://tourneo.app/pl/">
 <meta property="og:image" content="https://tourneo.app/img/pl/og.png">
 <meta property="og:image:width" content="1200">
@@ -25,10 +25,10 @@
 <meta property="og:locale" content="pl_PL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="tourneo.app: prowadź turniej z telefonu">
-<meta name="twitter:description" content="Dodaj uczestników, wybierz format, wpisuj wyniki i patrz, jak drabinka i tabela się zmieniają. Puchar, liga, system szwajcarski i więcej, na Androida i iPhone’a.">
+<meta name="twitter:description" content="Dodaj uczestników, wybierz format, wpisuj wyniki i patrz, jak drabinka i tabela się zmieniają. Puchar, liga, system szwajcarski i więcej, na Androidzie i w przeglądarce.">
 <meta name="twitter:image" content="https://tourneo.app/img/pl/og.png">
 <link rel="preload" href="/fonts/nunito-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style.css?v=5">
+<link rel="stylesheet" href="/css/style.css?v=6">
 <script src="/js/scroll.js?v=5" defer></script>
 </head>
 <body>
@@ -39,13 +39,13 @@
 <nav aria-label="Główne">
 <a class="wide" href="/pl/#formats">Formaty</a>
 <a class="wide" href="/pl/#what">Zastosowania</a>
-<a class="download" href="/pl/#get">Pobierz</a>
+<a class="download" href="/pl/#get">Start</a>
 <a class="lang" href="/" hreflang="en" lang="en" aria-label="EN: English"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span>EN</span></a>
 <button class="menu-button" type="button" popovertarget="menu" aria-label="Menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></button>
 <div class="menu" id="menu" popover onclick="this.hidePopover()">
 <a href="/pl/#formats">Formaty</a>
 <a href="/pl/#what">Zastosowania</a>
-<a href="/pl/#get">Pobierz</a>
+<a href="/pl/#get">Start</a>
 </div>
 </nav>
 </div>
@@ -56,11 +56,12 @@
 <div class="wrap hero-grid">
 <div class="hero-text">
 <h1>Stwórz, dostosuj, graj!</h1>
-<p class="lead">Poznaj tourneo.app – aplikację mobilną, dzięki której w kilka chwil stworzysz turniej dopasowany do Twoich potrzeb.</p>
+<p class="lead">Poznaj tourneo.app – aplikację, dzięki której w kilka chwil stworzysz turniej dopasowany do Twoich potrzeb.</p>
 <p class="lead">Dodaj uczestników, wybierz format, wpisuj wyniki i patrz, jak drabinka zmienia się na Twoich oczach!</p>
 <div class="stores">
 <a class="store-badge" href="https://play.google.com/store/apps/details?id=app.tourneo"><img src="/img/pl/google-play-badge.png" width="646" height="192" decoding="async" alt="Pobierz z Google Play"></a>
 <span class="store" role="img" aria-label="App Store: Wkrótce"><span class="store-pre">Wkrótce</span><span class="store-name">App Store</span></span>
+<a class="store web" href="https://web.tourneo.app/" aria-label="Otwórz w przeglądarce"><span class="store-pre">Otwórz w</span><span class="store-name">Przeglądarce</span></a>
 </div>
 </div>
 <div class="hero-art" role="img" aria-label="Drabinka pucharowa, która przechodzi przez telefon z aplikacją tourneo.app i kończy się złotym pucharem">
@@ -188,14 +189,14 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 </ul></div>
 <div class="keep"><div class="phone"><img src="/img/pl/home-list.webp" width="660" height="1434" decoding="async" loading="lazy" alt="Lista z trzema turniejami w różnych dyscyplinach, jeden zakończony"></div></div>
 </div>
-<p class="wrap data"><strong>Twoje turnieje zostają w telefonie.</strong> Zapisują się lokalnie, więc aplikacja działa też offline. <a href="/pl/privacy/">Polityka prywatności</a></p>
+<p class="wrap data"><strong>Twoje turnieje zostają na Twoim urządzeniu.</strong> Zapisują się lokalnie, a aplikacja na Androida działa też offline. <a href="/pl/privacy/">Polityka prywatności</a></p>
 </section>
 
 <section class="get navy" aria-labelledby="get">
 <div class="wrap">
 <div class="get-text">
-<h2 id="get">Pobierz tourneo.app</h2>
-<p class="lead">Dostępna w Google Play. Wkrótce w App Store.</p>
+<h2 id="get">Rozpocznij swój turniej</h2>
+<p class="lead">Pobierz aplikację na Androida z Google Play albo zacznij w przeglądarce. Wkrótce także w App Store.</p>
 <!-- STORE URLS: when the App Store app is live, replace the App Store <span class="store">
      below with <a class="store" href="STORE-URL"> and drop the "Wkrótce" label.
      Do this on both the English page (index.html) and the Polish page (pl/index.html).
@@ -203,6 +204,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 <div class="stores">
 <a class="store-badge" id="store-google-play" href="https://play.google.com/store/apps/details?id=app.tourneo"><img src="/img/pl/google-play-badge.png" width="646" height="192" decoding="async" loading="lazy" alt="Pobierz z Google Play"></a>
 <span class="store" id="store-app-store" role="img" aria-label="App Store: Wkrótce"><span class="store-pre">Wkrótce</span><span class="store-name">App Store</span></span>
+<a class="store web" id="store-web" href="https://web.tourneo.app/" aria-label="Otwórz w przeglądarce"><span class="store-pre">Otwórz w</span><span class="store-name">Przeglądarce</span></a>
 </div>
 <p>Masz pytania? <a href="/pl/support/">Zajrzyj na stronę pomocy</a></p>
 </div>
@@ -213,7 +215,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 <footer class="site-footer">
 <div class="wrap foot">
 <p><span class="wordmark" aria-label="tourneo.app"><span aria-hidden="true">tourneo<span class="app">.app</span></span></span></p>
-<nav aria-label="Stopka"><a href="/pl/privacy/">Polityka prywatności</a><a href="/pl/support/">Pomoc</a><a href="/" hreflang="en" lang="en">English</a></nav>
+<nav aria-label="Stopka"><a href="/pl/terms/">Regulamin</a><a href="/pl/privacy/">Polityka prywatności</a><a href="/pl/support/">Pomoc</a><a href="/" hreflang="en" lang="en">English</a></nav>
 <p class="legal">Google Play i logo Google Play są znakami towarowymi firmy Google LLC.</p>
 </div>
 </footer>
